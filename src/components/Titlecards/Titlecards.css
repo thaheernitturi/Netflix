@@ -1,0 +1,28 @@
+.Titlecards{
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+.Titlecards h2{
+    margin-bottom: 8px;
+}
+.cards-list{
+    display: flex;
+    gap: 10px;
+    overflow-x: scroll;
+    
+}
+.cards-list::-webkit-scrollbar{
+    display: none;
+}
+.cards-list img{
+    width: 240px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.card-data{
+    text-decoration: none;
+    color: #fff;
+}
+
+

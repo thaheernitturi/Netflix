@@ -1,0 +1,49 @@
+.player{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.player img{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 50px;
+    cursor: pointer;
+}
+.player iframe{
+    border-radius: 4px;
+}
+.player-info{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+}
+
+@media (max-width: 600px) {
+
+    .player {
+        padding-top: 60px;
+        height: auto;
+    }
+
+    .player img {
+        width: 40px;
+        top: 15px;
+        left: 15px;
+    }
+
+    .player iframe {
+        width: 95%;
+        height: 220px;
+    }
+
+    .player-info {
+        flex-direction: column;
+        gap: 10px;
+        width: 95%;
+        font-size: 13px;
+    }
+}
